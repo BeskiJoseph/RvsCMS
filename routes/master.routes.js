@@ -1,6 +1,6 @@
 const router = require('express').Router();
-const auth = require('../middlewares/auth');
-const role = require('../middlewares/role');
+const auth = require('../middleware/authMiddleware');
+const role = require('../middleware/roleMiddleware');
 
 const Department = require('../models/Department');
 const Programme = require('../models/Programme');

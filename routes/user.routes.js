@@ -1,8 +1,8 @@
 const router = require('express').Router();
 const User = require('../models/User');
 const bcrypt = require('bcryptjs');
-const auth = require('../middlewares/auth');
-const role = require('../middlewares/role');
+const auth = require('../middleware/authMiddleware');
+const role = require('../middleware/roleMiddleware');
 
 // SuperAdmin adds Staff/User
 router.post('/', auth, role(['SuperAdmin']), async (req, res) => {
